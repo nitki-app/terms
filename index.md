@@ -1,7 +1,7 @@
 <!-- ru -->
 # Условия использования приложения Nitki
 
-Действует с 4 ноября 2026 года.
+Действует с 23 декабря 2026 года.
 
 Приложение Nitki делает схемы для вышивки крестом из ваших фото, открывает схемы из файлов других программ и из PDF дизайнеров и помогает вышивать по ним с экрана телефона. Его выпускает ИП Максим Хорошилов (Maksim Khoroshilov, IE), Армения. Эти условия — договор между вами и нами: как пользоваться приложением и что происходит, когда вы в нём что-то покупаете. Когда вы устанавливаете приложение или покупаете в нём, вы принимаете эти условия. Скачивание и оплата проходят через Google Play по условиям Google Play. Что происходит с вашими данными, говорит политика конфиденциальности: https://nitki-app.github.io/privacy/
 
@@ -15,9 +15,9 @@ Nitki делает схему из вашего фото, открывает ф�
 
 ## Что бесплатно и за что платят
 
-Своя схема — из фото или из файла — видна бесплатно целиком: размер, цвета, правки, список ниток и что купить в магазине. Таких схем можно сделать сколько угодно.
+Своя схема — из фото или из файла — видна бесплатно целиком: размер, цвета, правки, список ниток и что купить в магазине. Таких схем можно сделать сколько угодно. Бесплатна и картинка вышивки — как будет выглядеть готовая работа: её можно сохранить в телефон и отправить. Пока схема не оплачена, в углу картинки стоит мелкая подпись Nitki; после оплаты подписи нет.
 
-Оплата нужна, чтобы пользоваться готовой схемой: сохранить её в PDF, OXS или PNG, напечатать или вышивать по ней с экрана. Выбор из двух: «Одна новая схема» — оплата только этой схемы, и она ваша навсегда; «Безлимит схем навсегда» — одна оплата за все ваши схемы, и те, что уже есть, и новые. Цену вы видите в приложении до оплаты: её называет Google Play в валюте вашей страны.
+Оплата нужна, чтобы пользоваться готовой схемой: сохранить её в PDF или OXS, сохранить картинку по клеткам (схему цветными квадратиками, без символов), напечатать или вышивать по ней с экрана. Выбор из двух: «Одна новая схема» — оплата только этой схемы, и она ваша навсегда; «Безлимит схем навсегда» — одна оплата за все ваши схемы, и те, что уже есть, и новые. Цену вы видите в приложении до оплаты: её называет Google Play в валюте вашей страны.
 
 Это не подписка: купленное остаётся у вас навсегда, повторных списаний нет. Рекламы в приложении нет.
 
@@ -78,7 +78,7 @@ Nitki делает схему из вашего фото, открывает ф�
 <!-- en -->
 # Nitki Terms of Use
 
-Effective November 4, 2026.
+Effective December 23, 2026.
 
 Nitki makes cross-stitch patterns from your photos, opens patterns from other programs’ files and from designers’ PDFs, and helps you stitch from them on your phone’s screen. It is published by Maksim Khoroshilov, individual entrepreneur (IE), Armenia. These terms are the agreement between you and us: how you may use the app and what happens when you buy something in it. By installing the app or buying in it, you accept these terms. Downloading and payment go through Google Play, under Google Play’s own terms. What happens to your data is explained in the privacy policy: https://nitki-app.github.io/privacy/
 
@@ -92,9 +92,9 @@ Nitki makes a pattern from your photo, opens pattern files of other programs and
 
 ## What is free and what you pay for
 
-Your own pattern — from a photo or from a file — is free to see in full: its size, colors, edits, the thread list and what to buy in the shop. You can make as many patterns as you like.
+Your own pattern — from a photo or from a file — is free to see in full: its size, colors, edits, the thread list and what to buy in the shop. You can make as many patterns as you like. The picture of the stitching — how the finished piece will look — is free too: you can save it to your phone and send it. While the pattern is not paid for, the picture carries a small Nitki mark in the corner; after paying, there is no mark.
 
-You pay to use a finished pattern: to save it as PDF, OXS or PNG, to print it, or to stitch from it on the screen. There are two choices: “One new pattern” pays for that pattern only, and it is yours forever; “Unlimited patterns forever” is one payment for all your patterns, the ones you already have and the ones you make later. You see the price in the app before you pay; Google Play shows it in your country’s currency.
+You pay to use a finished pattern: to save it as PDF or OXS, to save the picture by cells (the chart in colored squares, no symbols), to print it, or to stitch from it on the screen. There are two choices: “One new pattern” pays for that pattern only, and it is yours forever; “Unlimited patterns forever” is one payment for all your patterns, the ones you already have and the ones you make later. You see the price in the app before you pay; Google Play shows it in your country’s currency.
 
 This is not a subscription: what you buy stays yours forever, and nothing is charged again. The app has no ads.
 
